@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Màu cơ bản của ứng dụng -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Bảng màu Pastel -->
+    <color name="pastel_pink">#FFD1DC</color>
+    <color name="pastel_blue">#AEC6CF</color>
+    <color name="pastel_green">#CDEACB</color>
+    <color name="pastel_yellow">#FDFD96</color>
+
+    <!-- Màu chính (Primary) dùng làm màu nhấn cho navigation -->
+    <color name="primary_pastel">@color/pastel_blue</color>
+    <!-- Màu nền chung cho các Fragment -->
+    <color name="background_light">#F8F8F8</color>
+    <!-- Màu chữ cho độ tương phản cao -->
+    <color name="text_dark">#444444</color>
+</resources>
